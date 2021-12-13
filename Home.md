@@ -10,4 +10,5 @@ I had problems because it is possible to install ROS2, however I could not run t
 
 To understand the basics of ROS2 complete as a minimum the beginner tutorials.
 
-http://docs.ros.org/en/rolling/Tutorials.html
+http://docs.ros.org/en/galactic/Tutorials.html
+
