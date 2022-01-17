@@ -1,14 +1,19 @@
-Welcome to the ROS Documentation
+# PGE 2022
 
-I choose to install ROS2 galactic version because is the last ans stable version 
+Welcome to official repository of the Robotics project of M2 SME 2021/2022. Here you will find important documentation and come tutorials to use ROS
 
-To install ROS2 galactic version fallow this tutorial 
-http://docs.ros.org/en/galactic/Installation/Ubuntu-Install-Debians.html
+## ROS + Raspberry Pi Tutorials
 
-**note** that this tutorial is not fully functional for the Ubuntu 20.04 version on windows
-I had problems because it is possible to install ROS2, however I could not run the packages, because the QT plugins are not installed correctly 
+- Install The image
+- Create a package
+- Compile a Package
 
-To understand the basics of ROS2 complete as a minimum the beginner tutorials.
+## Desktop ROS
 
-http://docs.ros.org/en/galactic/Tutorials.html
+- Install ROS
+- Create a ROS workspace
+- Create a package
+- Compile a package
+- Execute a package
+- Connect multiple ROS machines
 
