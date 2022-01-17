@@ -8,6 +8,7 @@ Welcome to official repository of the Robotics project of M2 SME 2021/2022. Here
 - [Create a package](https://github.com/PGE-SME-2021/GUI_Robot/wiki/rpi_create_package)
 - [Compile a Package](https://github.com/PGE-SME-2021/GUI_Robot/wiki/rpi_compile)
 - Create custom messages
+- [Launch Files](https://github.com/PGE-SME-2021/GUI_Robot/wiki/rpi_launch)
 - [Usefull commands](https://github.com/PGE-SME-2021/GUI_Robot/wiki/rpi_commands)
 
 ## Desktop ROS
